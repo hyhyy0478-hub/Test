@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body {
+  background-image: url("sigma.png");
+  background-size: 10%;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+.overlay {
+  background-color: black;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0%;
+  right: 0%;
+  opacity: 80%;
+  z-index: -1;
+}
+img {
+  height: 100%;
+  position: absolute;
+  top: 50%;
+  right: 50%;
+  transform: translate(50%, -50%);
+}
+h1 {
+  font-size: 60px;
+  opacity: 0;
+  color: red;
+  width: 100%;
+  text-align: center;
+  position: absolute;
+  top: 30%;
+  right: 50%;
+  transform: translate(50%, -50%);
+  font-weight: bolder;
+  text-shadow: 5px 5px black;
+  animation-duration: 5s;
+  animation-name: fade;
+}
+
+@keyframes fade {
+  0% {
+    opacity: 100%;
+    display: block;
+  }
+  50% {
+    opacity: 100%;
+    display: block;
+  }
+  100% {
+    opacity: 0%;
+    display: none;
+  }
+}
